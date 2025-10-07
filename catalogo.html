@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo · Monzzai</title>
+  <meta name="description" content="Algodón premium, estilo para todos – Monzzai.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Monzzai" class="brand-logo">
+      <span class="brand-text">Monzzai</span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+    <nav id="main-nav" class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="personalizados.html">Personalizados</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="carrito.html" class="cart-link">🛒 <span id="cart-count">0</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="section">
+  <div class="container">
+    <h1>Catálogo</h1>
+    <div class="catalog-grid">
+      <aside class="filters">
+        <h3>Filtros</h3>
+        <div class="filter-block">
+          <label>Talla</label>
+          <div class="chips" id="chip-sizes">
+            <button class="chip" data-filter="talla" data-value="4">4</button>
+            <button class="chip" data-filter="talla" data-value="6">6</button>
+            <button class="chip" data-filter="talla" data-value="8">8</button>
+            <button class="chip" data-filter="talla" data-value="10">10</button>
+            <button class="chip" data-filter="talla" data-value="12">12</button>
+            <button class="chip" data-filter="talla" data-value="S">S</button>
+            <button class="chip" data-filter="talla" data-value="M">M</button>
+            <button class="chip" data-filter="talla" data-value="L">L</button>
+            <button class="chip" data-filter="talla" data-value="XL">XL</button>
+          </div>
+        </div>
+        <div class="filter-block">
+          <label>Color</label>
+          <input type="text" placeholder="Ej. Negro, Beige" id="color-input">
+        </div>
+        <div class="filter-block">
+          <label>Categoría</label>
+          <select id="categoria-select">
+            <option value="">Todas</option>
+            <option>Niños</option>
+            <option>Mujeres</option>
+            <option>Hombres</option>
+            <option>Personalizados</option>
+          </select>
+        </div>
+        <button class="btn small" onclick="applyFilters()">Aplicar</button>
+      </aside>
+      <section class="catalog">
+        <div id="catalog-list" class="cards grid-3">
+          <!-- Productos renderizados por JS -->
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>Monzzai</h4>
+      <p>Marca peruana especializada en prendas de algodón premium. Diseñamos y confeccionamos en nuestro propio taller.</p>
+      <p class="muted">© 2024 Monzzai. Todos los derechos reservados.</p>
+    </div>
+    <div>
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="personalizados.html">Personalizados</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li>El Agustino, Lima, Perú</li>
+        <li><a href="tel:+51998888777">+51 998 888 777</a></li>
+        <li><a href="mailto:hola@monzzai.com">hola@monzzai.com</a></li>
+        <li><a href="https://wa.me/51998888777" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
